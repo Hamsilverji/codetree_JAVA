@@ -8,13 +8,7 @@ public class Main {
         int B_M = sc.nextInt();
         int B_E = sc.nextInt();
 
-        if (A_M < B_M)
-            System.out.println("B");
-        
-        else if (A_M > B_M)
-            System.out.println("A");
-
-        else if (A_E > B_E)
+        if (A_M > B_M || (A_M == B_M && A_E > B_E))
             System.out.println("A");
 
         else 
